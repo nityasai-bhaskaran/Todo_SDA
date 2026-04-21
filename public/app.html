@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App List</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page">
+
+  <main class="appShell">
+
+    <header class="topBar">
+      <div>
+        <div class="headTitle" id="welcome">Hi 👋</div>
+        <div class="headSub">Daily limit: <b>3 tasks</b>. Each task has ⏱️ Timer + 🔔 Reminder</div>
+      </div>
+      <div class="actions">
+        <button class="iconBtn" id="themeBtn" title="Theme">🌙</button>
+        <button class="btn" id="logoutBtn">Logout</button>
+      </div>
+    </header>
+
+    <section class="row">
+      <div class="grid">
+        <input class="input" id="taskText" placeholder="Enter your task..." maxlength="120"/>
+        <input class="input" id="reminderTime" type="datetime-local" />
+        <button class="btn primary" id="addBtn">＋ Add Task</button>
+      </div>
+      <div class="headSub" style="margin-top:10px;">
+        Reminder time optional. Timer can be started after task is created.
+      </div>
+    </section>
+
+    <section class="row">
+      <div class="grid">
+        <input class="input" id="search" placeholder="Search tasks..."/>
+        <select class="input" id="filter">
+          <option value="all" selected>All</option>
+          <option value="active">Active</option>
+          <option value="done">Completed</option>
+        </select>
+        <button class="btn" id="clearDone">Clear Done</button>
+      </div>
+    </section>
+
+    <ul id="list" class="list"></ul>
+
+    <div class="footer">Built by <b>Nityasai</b></div>
+  </main>
+
+<script src="app.js"></script>
+</body>
+</html>

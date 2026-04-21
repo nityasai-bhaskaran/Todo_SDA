@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: todo-app-config
+data:
+  DB_HOST: "todo-db-service"
+  DB_NAME: "todo_db"
+  DB_USER: "root"
+  REDIS_URL: "redis://redis-service:6379"

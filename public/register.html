@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App List | Register</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body class="page">
+
+  <div class="authWrap">
+    <div class="authCard">
+
+      <header class="authTop">
+        <div>
+          <div class="brand">To-Do App List</div>
+          <div class="sub">Create account to manage tasks professionally ✅</div>
+        </div>
+        <button class="iconBtn" id="themeBtn" title="Theme">🌙</button>
+      </header>
+
+      <form class="form" id="regForm">
+
+        <!-- Full name -->
+        <div>
+          <div class="label">Full Name</div>
+          <input class="input" id="name" placeholder="Nityasai Bhaskaran" required />
+        </div>
+
+        <!-- Email -->
+        <div>
+          <div class="label">Email</div>
+          <input class="input" id="email" placeholder="name@gmail.com" required />
+        </div>
+
+        <!-- Password -->
+        <div>
+          <div class="label">Password</div>
+
+          <div class="passWrap">
+            <input class="input" id="password" type="password" placeholder="Create password" required />
+            <button class="eyeBtn" type="button" id="eyeBtn1" title="Show/Hide">👁</button>
+          </div>
+
+          <!-- Live strength -->
+          <div class="strengthBox">
+            <div class="strengthRow">
+              <span>Password strength</span>
+              <span id="strengthText">—</span>
+            </div>
+            <div class="strengthBar">
+              <div class="strengthFill" id="strengthFill"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Confirm password -->
+        <div>
+          <div class="label">Confirm Password</div>
+
+          <div class="passWrap">
+            <input class="input" id="confirm" type="password" placeholder="Confirm password" required />
+            <button class="eyeBtn" type="button" id="eyeBtn2" title="Show/Hide">👁</button>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <button class="btn primary" type="submit">Create Account</button>
+
+        <div class="sub">
+          Already have an account? <a href="/login.html">Go to login</a>
+        </div>
+
+        <!-- message box -->
+        <div class="msg" id="msg" style="display:none;"></div>
+
+      </form>
+
+      <div class="footer">
+        Built by <b>Nityasai</b>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>

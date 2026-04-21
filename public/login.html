@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App List | Login</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="page">
+
+  <div class="authWrap">
+    <div class="authCard">
+      <header class="authTop">
+        <div>
+          <div class="brand">To-Do App List</div>
+          <div class="sub">Hi 👋 Welcome back. Login to continue.</div>
+        </div>
+        <button class="iconBtn" id="themeBtn" title="Theme">🌙</button>
+      </header>
+
+      <form class="form" id="loginForm">
+        <div>
+          <div class="label">Email</div>
+          <input class="input" id="email" placeholder="name@gmail.com" required />
+        </div>
+
+        <div>
+          <div class="label">Password</div>
+          <div class="passWrap">
+            <input class="input" id="password" type="password" placeholder="Enter password" required />
+            <button class="eyeBtn" type="button" id="eyeBtn">👁</button>
+          </div>
+        </div>
+
+        <button class="btn primary" type="submit">Sign In</button>
+        <div class="sub">New user? <a href="/register.html">Create account</a></div>
+        <div class="msg" id="msg" style="display:none;"></div>
+      </form>
+
+      <div class="footer">Built by <b>Nityasai</b></div>
+    </div>
+  </div>
+
+<script src="login.js"></script>
+</body>
+</html>

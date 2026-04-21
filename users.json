@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1769103180705,
+    "name": "nityasai",
+    "email": "nityasaib95@gmail.com",
+    "passwordHash": "517cc43f30eecdf9afa241471b3bc061d59472aca804a93408da7981a3ca79f2",
+    "token": ""
+  },
+  {
+    "id": 1769103221713,
+    "name": "nityasai",
+    "email": "nityasai67@test.com",
+    "passwordHash": "517cc43f30eecdf9afa241471b3bc061d59472aca804a93408da7981a3ca79f2",
+    "token": ""
+  },
+  {
+    "id": 1769103294826,
+    "name": "nityasai",
+    "email": "nityasai76@test.com",
+    "passwordHash": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+    "token": "3200d76aa2ea57e9d869d70246d16d60909701dd85030ec9"
+  },
+  {
+    "id": 1769104304464,
+    "name": "nityasai",
+    "email": "nityasai7@test.com",
+    "passwordHash": "113227205f0ebcdd0fa78020c468fd877c0a8a995e672eb52e9129225f92b6d4",
+    "token": ""
+  },
+  {
+    "id": 1769106022076,
+    "name": "Goku",
+    "email": "Goku@123.com",
+    "passwordHash": "56d30c01c04257105add528bb1fab2c48cf8364e9bd8c3c57b486612dcacacfe",
+    "token": ""
+  },
+  {
+    "id": 1769144896827,
+    "name": "GOKU",
+    "email": "nityasai6@test.com",
+    "passwordHash": "113227205f0ebcdd0fa78020c468fd877c0a8a995e672eb52e9129225f92b6d4",
+    "token": "c00e0732e3d0e048d06b3e9d75d0a777c331d30a6683a0ce"
+  },
+  {
+    "id": 1772097187055,
+    "name": "hermon",
+    "email": "hermon@xyz.com",
+    "passwordHash": "a1bee3cb41e555e7d6e437da9e5a251bf935ef8c4fc8b8f7fa38588af8326bbd",
+    "token": "1fa6a4d83ca0e2428cdd058d25e42433ebdf357ba519f681"
+  }
+]

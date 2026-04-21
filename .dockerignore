@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+users.json
+tasks.json
+user.json
+.env
+.git
+.gitignore
+implementation_plan.md
+task.md
+walkthrough.md
+Dockerfile
+docker-compose.yml
+k8s/
