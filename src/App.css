@@ -1,0 +1,84 @@
+/* Layout Specifics */
+.dashboard-layout {
+  --sidebar-width: 280px;
+  --header-height: 80px;
+}
+
+.sidebar {
+  border-right: 1px solid var(--border);
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    --sidebar-width: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    left: -100%;
+    height: 100vh;
+    z-index: 100;
+  }
+  
+  .sidebar.open {
+    left: 0;
+    width: 100%;
+  }
+  
+  .topbar {
+    padding: 0 1rem !important;
+  }
+}
+
+/* Scrollable areas */
+main {
+  background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.05) 0%, transparent 50%);
+}
+
+/* Utility for grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+/* Animations for view switching */
+.view-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.view-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.3s ease;
+}
+
+/* Custom Checkbox */
+input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--border-bright);
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--tr-fast);
+}
+
+input[type="checkbox"]:checked {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+input[type="checkbox"]:checked::after {
+  content: '✓';
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}

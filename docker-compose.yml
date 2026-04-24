@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "5000:5000"
+    # Load environment variables from the root .env file
+    env_file:
+      - .env
+    volumes:
+      # Mount the entire data directory for persistence
+      - ./backend/data:/app/data
+
+  frontend:
+    build:
+      context: .
+      args:
+        - VITE_API_URL=${VITE_API_URL:-http://localhost:5000/api}
+        - VITE_GOOGLE_CLIENT_ID=${VITE_GOOGLE_CLIENT_ID}
+        - VITE_RAZORPAY_KEY_ID=${VITE_RAZORPAY_KEY_ID}
+    ports:
+      - "80:80" # Exposed on port 80 for default web access
+    depends_on:
+      - backend
